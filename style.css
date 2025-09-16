@@ -1,0 +1,311 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: 'Times New Roman', Times, serif; */
+    font-family: sans-serif;
+}
+body
+{
+    color: antiquewhite;
+    background-color: #120a29;
+}
+header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 10%;
+    background:#7B1FA2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+.logo {
+ position: relative;
+ font-size: 25px;
+ color: #fff;
+ text-decoration: none;
+ font-weight: 500;
+ 
+
+}
+.navbar{
+    display: flex;
+    margin-right: -5%;
+    
+}
+.navbar a {
+    display: inline-block;
+    font-size: 25px;
+    color: antiquewhite;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 35px;
+    transition: .3s;
+}
+.navbar a:hover{
+    color: #0ef;
+}
+@media (max-width: 760px){
+    .navbar a {
+        margin-left: 18px;
+        font-size: 16px;
+    }
+}
+.home {
+    position: relative;
+    width: 100%;
+    flex-wrap: wrap-reverse;
+    justify-content: space-between;
+    height: 100vh;
+    background: #120a29;
+    /* background: rgb(90, 19, 75); */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 70px 10% 0;
+}
+.home-content {
+    max-width: 600px;
+}
+.home-content h3{
+    font-size: 32px;
+    font-weight: 700;
+}
+.home-content h1{
+    font-size: 50px;
+    font-weight: 700;
+    margin: -3px 0;
+
+}
+.home-content h2{
+    font-size: 40px;
+    font-weight: 700;
+    margin: -3px 0;
+
+}
+.home-content p{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+  
+}
+.text{
+    color: rgb(221, 45, 148);
+}
+.home-sci a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid #0ef;
+    border-radius: 50%;
+    font-size: 20px; 
+    text-decoration: none;
+    color: #0ef;
+    margin: 30px 15px 30px 0;
+}
+.home-sci a:hover{
+    background: #0ef;
+    color:  rgb(20, 2, 16);
+    box-shadow: 0 0 20px #0ef;
+
+}
+.btn-box {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #0ef;
+    border-radius: 40px;
+    font-size: 16px;
+    color:rgb(20, 2, 16) ;
+    letter-spacing: 1px;
+    text-decoration: none;
+    font-weight: 600;
+
+}
+.btn-box:hover {
+    box-shadow: 0 0 5px cyan,0 0 25px cyan,0 0 50px cyan,0 0 100px cyan,0 0 200px cyan;
+}
+.photo{
+    width:30%;
+    margin-bottom: 5%;
+}
+.photo img{
+    width: 120%;
+    /* border: 4px solid cyan; */
+    box-shadow: 0 0 5px rgb(221, 45, 148),0 0 25px  rgb(221, 45, 148),
+    0 0 50px  rgb(221, 45, 148),0 0 100px  rgb(221, 45, 148);
+    border-radius: 200px;
+    display: block;
+    margin: auto;
+}
+
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+    padding-bottom: 6rem;
+    padding-top: 40px;
+}
+.about-img img{
+    max-width: 250px; 
+    border: 1px  rgb(221, 45, 148) ;
+    box-shadow: 0 0 5px rgb(221, 45, 148),0 0 25px  rgb(221, 45, 148),
+    0 0 45px  rgb(221, 45, 148);
+    border-radius: 200px;
+    display: block;
+    margin: auto;
+}
+#about
+{
+    background: #120a29;
+  
+}
+.about-bigtext h1{
+    font-size: 32px;
+    font-weight: 700;
+}
+.about-bigtext span{
+     color: rgb(221, 45, 148); 
+    
+}
+.about-smalltext h3{
+    font-size: 20px;
+    margin-left: 35px;
+    margin-right: 35px;
+
+}
+.skills-heading {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.skills-heading span {
+    color: rgb(221, 45, 148);
+}
+/* General Container */
+.container1 {
+    max-width: 600px;
+    margin: 100px auto;
+    background-color: rgba(250, 244, 244, 0.15); 
+    padding: 50px;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+.heading1 {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+.Technical-bars .bar {
+    margin-bottom: 25px;
+}
+
+
+.Technical-bars .bar i {
+    font-size: 24px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+
+.Technical-bars .bar .info span {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+
+.progress-line {
+    position: relative;
+    height: 7px;
+    background: black;
+    border-radius: 0px;
+    margin-top: 8px;
+    overflow: visible; 
+}
+
+
+.progress-line span {
+    position: absolute;
+    height: 100%;
+    width: 0; 
+    border-radius: 0px;
+    background-color:#0ef;
+    transition: width 2s ease-in-out; 
+}
+.progress-line .percent {
+    position: absolute;
+    top: 50%;
+    left: 100%; 
+    transform: translate(5px, -50%); 
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    white-space: nowrap;
+      
+}
+ .contact {
+    max-width: 500px;
+    margin: 100px auto; 
+    background-color: rgba(250, 244, 244, 0.15); 
+    
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    text-align: left;
+}
+
+.contact-heading {
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact-heading span {
+    color: rgb(221, 45, 148); 
+
+}
+
+.contact-info input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-info label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.contact-info button {
+    padding: 10px 20px;
+    background-color:rgb(221, 45, 148);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact-info button:hover {
+    background-color: rgb(180, 30, 120);
+}
